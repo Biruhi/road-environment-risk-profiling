@@ -1,0 +1,14 @@
+metric,value
+Initial sampled rows,10000.0
+Duplicate rows removed,2472.0
+Rows removed for invalid collision severity,0.0
+Rows removed for true missing values,0.0
+Rows removed for unknown/missing categorical codes,4703.0
+Rows removed for invalid numeric values,0.0
+Rows removed for invalid/unknown speed limit,0.0
+Rows removed because labels were unmapped,0.0
+Final rows,2825.0
+Final columns,31.0
+Slight crashes,2135.0
+Serious/Fatal crashes,690.0
+Serious/Fatal percentage,24.42

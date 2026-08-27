@@ -1,0 +1,70 @@
+feature,mean_absolute_shap
+Pedestrian crossing: Human crossing control by other authorised person,0.4501141
+Light conditions: Darkness - no lighting,0.25371617
+Junction detail: Not at junction or within 20 metres,0.24728797
+Pedestrian crossing: Central refuge - no other controls,0.19211002
+Weather conditions: Fine + high winds,0.14860778
+Number of vehicles,0.1361792
+Junction control: Stop sign,0.13423
+Weather conditions: Other,0.12071054
+Speed limit,0.09910265
+Pedestrian crossing: No physical crossing facility within 50m,0.081905365
+Road surface conditions: Wet or damp,0.07212561
+Pedestrian crossing: Pedestrian phase at traffic signal,0.069455154
+First road class: B,0.068753295
+Pedestrian crossing: Zebra crossing,0.06867641
+Junction control: Auto traffic signal,0.059157472
+Light conditions: Darkness - lights lit,0.057263542
+Special conditions at site: Roadworks,0.03958661
+First road class: C,0.038356222
+Road type: Roundabout,0.032612495
+Junction detail: Junction with more than four arms (not roundabout),0.032072373
+Weather conditions: Fine no high winds,0.030040994
+Road type: One way street,0.028919214
+Road surface conditions: Dry,0.02777733
+Light conditions: Darkness - lighting unknown,0.025482263
+Junction detail: Using private drive or entrance,0.023189466
+Urban or rural area: Rural,0.01876493
+Pedestrian crossing: Pedestrian light crossing (pelican or puffin or toucan or similar),0.014519861
+Junction detail: T or staggered junction,0.013104425
+Junction detail: Other junction,0.011733725
+Urban or rural area: Urban,0.011163837
+Weather conditions: Raining no high winds,0.009590002
+Road type: Dual carriageway,0.008981741
+Junction detail: Crossroads,0.00890352
+First road class: Unclassified,0.00889345
+Road type: Single carriageway,0.008875227
+Light conditions: Daylight,0.006832131
+Road type: Slip road,0.00610879
+First road class: A,0.004709495
+Junction control: Give way or uncontrolled,0.004026427
+Carriageway hazards: None,0.0033590954
+Special conditions at site: None,0.00052258366
+Carriageway hazards: Roadworks,0.00047754947
+First road class: Motorway,0.0
+First road class: A(M),0.0
+Junction control: Authorised person,0.0
+Light conditions: Darkness - lights unlit,0.0
+Pedestrian crossing: Footbridge or subway,0.0
+Pedestrian crossing: Human crossing control by school crossing patrol,0.0
+Road surface conditions: Snow,0.0
+Weather conditions: Fog or mist,0.0
+Weather conditions: Raining + high winds,0.0
+Road surface conditions: Frost or ice,0.0
+Weather conditions: Snowing no high winds,0.0
+Special conditions at site: Road sign or marking defective or obscured,0.0
+Special conditions at site: Auto signal part defective,0.0
+Special conditions at site: Auto traffic signal - out,0.0
+Road surface conditions: Flood over 3cm. deep,0.0
+Special conditions at site: Mud,0.0
+Carriageway hazards: Defective traffic signals,0.0
+Special conditions at site: Oil or diesel,0.0
+Special conditions at site: Road surface defective,0.0
+Carriageway hazards: Oil or diesel,0.0
+Carriageway hazards: Permanent road signing or markings defective or obscured or inadequate,0.0
+Carriageway hazards: Mud,0.0
+Carriageway hazards: Dislodged vehicle load in carriageway,0.0
+Carriageway hazards: Involvement with previous collision,0.0
+Carriageway hazards: Other object in carriageway,0.0
+Carriageway hazards: Poor or defective road surface,0.0
+Carriageway hazards: Pedestrian in carriageway - not injured,0.0

@@ -1,0 +1,14 @@
+variable,mean_absolute_shap
+Pedestrian crossing,0.8767746
+Light conditions,0.34329423
+Junction detail,0.33629346
+Weather conditions,0.30895084
+Junction control,0.19741268
+Number of vehicles,0.13618027
+First road class,0.120711945
+Road surface conditions,0.099903226
+Speed limit,0.09910301
+Road type,0.085497074
+Special conditions at site,0.04010949
+Urban or rural area,0.029929142
+Carriageway hazards,0.0038366218

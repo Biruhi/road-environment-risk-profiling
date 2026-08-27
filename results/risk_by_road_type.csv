@@ -1,0 +1,5 @@
+road_type_label,mean_predicted_risk_percent,profile_count
+Roundabout,41.43,1
+One way street,45.0,1
+Dual carriageway,48.0,2
+Single carriageway,49.915333333333336,15

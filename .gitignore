@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.streamlit/secrets.toml
+
+# Full STATS19 source dataset - not uploaded
+data/dft-road-casualty-statistics-collision-last-5-years.csv
